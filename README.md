@@ -136,4 +136,4 @@ The system calculates reorder points using predicted demand, lead time, and a sa
 
 **Project:** AI-Based Demand Forecasting System
 
-**Author:** Raghavendra M
+**Author:** gammaabcd31
